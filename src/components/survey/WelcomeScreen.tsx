@@ -37,7 +37,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
           <div className="flex flex-col items-center gap-1.5">
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-slate-950 border border-amber-500/30 p-1.5 flex items-center justify-center overflow-hidden shadow-md">
               <img
-                src="/scrtc-logo.jpg"
+                src="/scrtc-logo.jpeg"
                 alt="شعار مركز السعيد للتأهيل والتدريب والاستشارات"
                 className="w-full h-full object-contain rounded-xl"
               />
@@ -57,7 +57,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
           <div className="flex flex-col items-center gap-1.5">
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#f4f5f7] border border-slate-700 p-1.5 flex items-center justify-center overflow-hidden shadow-md">
               <img
-                src="/talal-logo.jpg"
+                src="/talal-logo.jpeg"
                 alt="شعار المدرب طلال أحمد للتسويق الإلكتروني"
                 className="w-full h-full object-contain rounded-xl"
               />
